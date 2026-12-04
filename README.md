@@ -56,7 +56,8 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 Paste screenshots from the Virtual Lab showing the input voltage and frequency setting, the core position and the output voltage.
 
-<img width="331" height="406" alt="Screenshot 2026-12-04 215509" src="https://github.com/user-attachments/assets/8340b470-aa28-486a-b479-001497a8d1df" />
+<img width="583" height="475" alt="WhatsApp Image 2026-12-04 at 10 14 29 PM" src="https://github.com/user-attachments/assets/87ef17af-b510-4a9a-901b-1ee61f516584" />
+
 
 
 ### A. Positive displacement of core
